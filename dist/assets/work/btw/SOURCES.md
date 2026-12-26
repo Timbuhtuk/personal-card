@@ -1,5 +1,13 @@
 # Between Two Worlds preview sources
 
+The Work poster and gallery use the 16 December 2026 Biome Walk. The 720p H.264/AAC copy in `biome-walk.mp4` comes from `between-two-worlds-biomes-15s.mp4` (16:9). WebP frames in `../optimized/btw/` come from `Saved/BiomeWalk20261216/` in the game project.
+
+- `plains` and `cover` use `Take6/plains/frame.0149.png`.
+- `forest` uses `Take2/forest/frame.0070.png`.
+- `mountains` uses `Take2/mountains/frame.0080.png`.
+
+## October 2026 archive
+
 User-supplied project media. Copied image files are unchanged; framing and movement are implemented in `work-lab.css`.
 
 - `gameplay.png`: `T:/HNURE/Диплом/MediaContent/Devlog-Generation/Video/2026-10-17/remotion/public/thumbnail/forward-walk-frame-0025.png` — forest gameplay capture.

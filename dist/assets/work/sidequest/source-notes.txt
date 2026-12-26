@@ -1,3 +1,7 @@
+December 2026 gallery
+Captured the four-game library and the Witcher 3, Valhalla and Frostpunk trackers from SIDEQUEST's local static build in English, with empty browser storage apart from language preferences. Viewport 1440 × 840. The library capture uses the entire #library section. The poster pairs the library with the earlier TF29 capture.
+
+October 2026 archive
 Screenshots captured from the published SIDEQUEST website on 2026-10-18, 1280x720.
 home.jpg: https://timbuhtuk.github.io/sidequest/
 library.jpg: https://timbuhtuk.github.io/sidequest/#library

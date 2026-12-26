@@ -1,5 +1,9 @@
 # Tessera preview materials
 
+The poster now pairs the existing color mural with the official `Tessera.Desktop/Assets/Brand/tessera-mark.svg` and the macro editor. `../optimized/tessera/macros.webp` and its smaller cover come from `docs/images/history-macros/native-macro-applied.png`. The material editor uses `docs/images/material-maps/05-workspace-grid.jpg` from the same project.
+
+## October 2026 archive
+
 Captured from the user's updated `T:/Timbuhtuk/Applications/Tessera.exe` on 2026-10-18 through the native Windows app UI. These are real application screenshots, not reconstructed interface mockups.
 
 - `editor-light.png`: English Light theme, landscape source and actual 1000 × 667 nearest-neighbor upscale result.

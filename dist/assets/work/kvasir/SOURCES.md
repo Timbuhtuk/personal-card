@@ -1,5 +1,9 @@
 # Kvasir preview
 
+Work combines the iris artwork with a real Windows controller capture. The two lossless WebPs in `../optimized/kvasir/` use `Kvasir-1.5.0-Contrast.png` and `Kvasir-1.5.0-Light.png` from the project's `artifacts/Kvasir-v1.5.0/`. Both show demonstration data.
+
+## October 2026 archive
+
 `avatar.jpg` is the bot avatar supplied by the user: `T:/Timbuhtuk/images/DOTA2/Pics/photo_2023-06-27_22-27-54.jpg`. Copied without modifying the image content.
 
 The current banner uses `iris-turntable-detail-banner.webp`, a 1200 × 800 optimized copy of `iris-turntable-v8.png`. Both desktop hover and mobile inline previews show the same detailed close crop with layered gradient shading and a large KVASIR wordmark, matching the other project cards. The generated iris turntable is conceptual artwork, not a Kvasir interface. The earlier banners, avatar and all generated candidates are retained.
